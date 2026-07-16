@@ -1,0 +1,10 @@
+target/
+.DS_Store
+
+# IDE metadata
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+untitled/
